@@ -26,9 +26,9 @@ const AboutBannerAndTitle = () => {
           alt="About Us Banner"
           width={9771200}
           height={9797600}
-          className="w-full h-[400px] lg:h-[700px] rounded-bl-[50px] lg:rounded-bl-[200px] object-cover"
+          className="w-full h-72 lg:h-[700px] rounded-bl-[50px] lg:rounded-bl-[200px] object-cover"
         />
-        <div className="absolute -bottom-20 lg:-bottom-28 rounded-t-3xl bg-white py-6 px-10 lg:py-10 lg:px-14 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-2xl lg:text-4xl font-semibold shadow-sm">
+        <div className="absolute xl:-bottom-16 -bottom-[30px] md:-bottom-10 lg:-bottom-[60px] rounded-t-3xl bg-white py-4 md:py-6 px-4 md:px-6 lg:py-10 lg:px-14 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-xl md:text-2xl lg:text-4xl font-semibold shadow-sm">
           <h1>About Us</h1>
         </div>
       </div>
